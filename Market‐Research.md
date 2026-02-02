@@ -1,1 +1,0 @@
-# This is StudySnap's Market Research
