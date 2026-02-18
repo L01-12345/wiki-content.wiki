@@ -1,1 +1,1 @@
-# This is StudySnap's Project Review
+# Snapify
