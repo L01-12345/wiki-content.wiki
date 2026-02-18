@@ -1,8 +1,24 @@
-# StudySnap – Project Wiki
+# Snapify
 
-## Contents
+> Turn Snaps into Smart Notes
+
+## Giới thiệu
+
+**Snapify** là ứng dụng hỗ trợ học tập giúp sinh viên chuyển đổi ảnh chụp tài liệu thành ghi chú có thể tìm kiếm, chỉnh sửa và tổ chức một cách thông minh.
+
+Trong quá trình học tập, sinh viên thường xuyên chụp lại slide bài giảng, bảng viết tay hoặc tài liệu in. Tuy nhiên, những hình ảnh này thường bị “chìm” trong thư viện ảnh, khó tìm lại và ít khi được sử dụng hiệu quả.
+
+## Mục lục
 1. [Project Overview](./Project-Overview)
 2. [Market Research](./Market-Research)
 3. [Business Model Canvas](./Business-Model-Canvas)
 4. [MVP Features](./MVP-Features)
 5. [User Flows](./User-Flows)
+
+## Thành viên của nhóm
+
+1. Trần Trung Kiên - 2211738
+2. Nguyễn Lê Anh Đức
+3. Vũ Minh Khoa
+4. Hải Đoàn
+5. Tiến Anh
