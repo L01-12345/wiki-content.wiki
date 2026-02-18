@@ -1,6 +1,6 @@
 # Snapify
 
-> Turn Snaps into Smart Notes
+> Capture Smarter. Access Faster.
 
 ## Giới thiệu
 
@@ -22,3 +22,5 @@ Trong quá trình học tập, sinh viên thường xuyên chụp lại slide b�
 3. Vũ Minh Khoa
 4. Hải Đoàn
 5. Tiến Anh
+
+[Trang sau](./Project-Overview)
