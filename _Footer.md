@@ -1,3 +1,4 @@
+<div align="center">
 🚀 Nhóm Nghiên cứu & Phát triển Ứng dụng Quản Lý Nội Dung Thông Minh – Snapify
 Thành viên nhóm L01_12345:
 Trần Trung Kiên · Nguyễn Lê Anh Đức · Vũ Minh Khoa · Tiến Anh · Hải Đoàn
@@ -8,3 +9,4 @@ Trần Trung Kiên · Nguyễn Lê Anh Đức · Vũ Minh Khoa · Tiến Anh · 
 💡 “Capture Smarter. Access Faster.”
 
 ⭐ Nếu bạn thấy dự án hữu ích, hãy thả sao (★) cho repo nhé!
+</div>
