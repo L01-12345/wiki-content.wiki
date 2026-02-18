@@ -6,6 +6,7 @@ Thành viên nhóm L01_12345:
 Trần Trung Kiên · Nguyễn Lê Anh Đức · Vũ Minh Khoa · Tiến Anh · Hải Đoàn
 
 📅 Thời gian thực hiện: 01/2025 – 5/2025
+
 🏫 Trường Đại học Bách khoa – ĐHQG TP.HCM
 
 💡 “Capture Smarter. Access Faster.”
