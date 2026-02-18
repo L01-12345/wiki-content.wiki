@@ -1,7 +1,5 @@
 # 05. User flows
 
-# User Flows
-
 ## 1. Snap-To-Note Userflow
 <img alt="Image" src="https://github.com/user-attachments/assets/bdbcbf6c-cefd-4d5e-9318-2c592c8a488d" />
 
