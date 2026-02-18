@@ -1,6 +1,6 @@
 # MVP Features
 
-## 3. Key Selling Point Features
+## 1. Key Selling Point Features
 
 | Feature | User Problem | Value (1–5) | Impact (1–5) | Effort (1–5) | MVP? | Trạng thái |
 |--------|--------------|-------------|--------------|--------------|----------|------------|
