@@ -21,6 +21,6 @@ Trong quá trình học tập, sinh viên thường xuyên chụp lại slide b�
 2. Nguyễn Lê Anh Đức
 3. Vũ Minh Khoa
 4. Hải Đoàn
-5. Tiến Anh
+5. Nguyễn Trần Tiến Anh - 2210105
 
 [Trang sau](./Project-Overview)
