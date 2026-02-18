@@ -9,11 +9,11 @@
 Trong quá trình học tập, sinh viên thường xuyên chụp lại slide bài giảng, bảng viết tay hoặc tài liệu in. Tuy nhiên, những hình ảnh này thường bị “chìm” trong thư viện ảnh, khó tìm lại và ít khi được sử dụng hiệu quả.
 
 ## Mục lục
-1. [Project Overview](./Project-Overview)
-2. [Market Research](./Market-Research)
-3. [Business Model Canvas](./Business-Model-Canvas)
-4. [MVP Features](./MVP-Features)
-5. [User Flows](./User-Flows)
+1. [Project Overview](Project-Overview)
+2. [Market Research](Market-Research)
+3. [Business Model Canvas](Business-Model-Canvas)
+4. [MVP Features](MVP-Features)
+5. [User Flows](User-Flows)
 
 ## Thành viên của nhóm
 
