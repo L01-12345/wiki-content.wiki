@@ -19,7 +19,7 @@ Trong quá trình học tập, sinh viên thường xuyên chụp lại slide b�
 
 1. Trần Trung Kiên - 2211738
 2. Nguyễn Lê Anh Đức
-3. Vũ Minh Khoa
+3. Vũ Minh Khoa - 2211667
 4. Hải Đoàn
 5. Nguyễn Trần Tiến Anh - 2210105
 
