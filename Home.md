@@ -18,9 +18,9 @@ Trong quá trình học tập, sinh viên thường xuyên chụp lại slide b�
 ## Thành viên của nhóm
 
 1. Trần Trung Kiên - 2211738
-2. Nguyễn Lê Anh Đức
+2. Nguyễn Lê Anh Đức - 2210796
 3. Vũ Minh Khoa - 2211667
-4. Hải Đoàn
+4. Đoàn Công Hải - 2210878
 5. Nguyễn Trần Tiến Anh - 2210105
 
 [Trang sau](./Project-Overview)
